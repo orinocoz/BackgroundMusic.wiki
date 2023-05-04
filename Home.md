@@ -1,0 +1,2 @@
+[https://github.com/orinocoz/BackgroundMusic/tree/1ada18fd1609da5583b25bc3a658fc3ed5be35de/BGMApp/BGMApp/Base.lproj](https://app.codacy.com/project/badge/Grade/cba8fd0874ac4f569f4f880e473cbac9?branch=dev)Welcome to the BackgroundMusic wiki!
+https://github.com/orinocoz/BackgroundMusic/tree/1ada18fd1609da5583b25bc3a658fc3ed5be35de/BGMApp/BGMApp/Base.lproj
